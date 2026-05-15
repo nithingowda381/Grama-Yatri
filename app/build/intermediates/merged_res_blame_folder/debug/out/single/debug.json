@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.gramayatri.app-merged_res-73:/drawable_bg_stop_dot_selected.xml.flat",
+        "source": "com.gramayatri.app-main-75:/drawable/bg_stop_dot_selected.xml"
+    },
+    {
+        "merged": "com.gramayatri.app-merged_res-73:/color_bottom_nav_tint.xml.flat",
+        "source": "com.gramayatri.app-main-75:/color/bottom_nav_tint.xml"
+    },
+    {
+        "merged": "com.gramayatri.app-merged_res-73:/drawable_bg_stop_dot.xml.flat",
+        "source": "com.gramayatri.app-main-75:/drawable/bg_stop_dot.xml"
+    }
+]

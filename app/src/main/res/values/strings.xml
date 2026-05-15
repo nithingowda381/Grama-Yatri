@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grama Yatri</string>
+    <!-- Firebase placeholders to prevent startup crash -->
+    <string name="google_app_id">1:1234567890:android:abcdef123456789</string>
+    <string name="gcm_defaultSenderId">1234567890</string>
+    <string name="project_id">grama-yatri-placeholder</string>
+    <string name="google_api_key">fake-api-key-placeholder</string>
+    <string name="google_crash_reporting_api_key">fake-api-key-placeholder</string>
+    <string name="default_web_client_id">1234567890-placeholder.apps.googleusercontent.com</string>
+</resources>
